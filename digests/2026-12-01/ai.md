@@ -1,0 +1,19 @@
+**Anthropic delays its next frontier model and asks for a legal "speed limit" on AI** — In an essay on Monday, Dario Amodei said Anthropic has pushed pretraining of its next model back by at least six weeks, from November to January. It has also moved more than 100 technical staff onto alignment, security and safeguards work. He said no specific incident caused the delay. He proposed laws that would block training or deploying models above certain capability levels until safety catches up. He also wants a 60–90 day wait before a much stronger model can be used to build its successors. Anthropic will try a 14-day version of that wait on itself. Critics say both waiting periods are too short and that Anthropic's lobbying doesn't match the essay. Anthropic shares rose more than 3% on the day.
+*Why it matters:* Claude's release pace is the main thing setting how fast your agent tooling gets better, and that pace is now slowing on purpose.
+Source: [TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
+
+**Gemini 4 Argon and Carbon API prices double today** — Google's pricing page now lists both models at $4 per million input tokens and $20 per million output tokens from December 1. They were $2 and $10. Context caching rises to $0.20, and Batch, Flex and Priority rates double as well. The Gemini app is not affected, and Hydrogen prices are not affected.
+*Why it matters:* any script, backend feature or agent that calls Argon or Carbon through an API key costs twice as much from today, so check your usage or move cheap jobs to a smaller model.
+Source: [Google AI Studio pricing](https://aistudio.google.com/docs/pricing)
+
+**Apple signs news publishers to supply Siri AI answers** — Apple announced on Monday that Siri AI will answer questions using current and past reporting from more than 20 publishers, with links back to the original stories. Partners include AP, the BBC, CNN, The Guardian, The Washington Post, Axios and Condé Nast. The New York Times is not among them, and terms were not disclosed. Siri AI is still in beta, was built with help from Google, and isn't available on iPhones in the EU.
+*Why it matters:* Apple is paying for licensed content instead of scraping it, which is a hint at what App Review may expect from apps that show AI-generated answers.
+Source: [The Next Web](https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships)
+
+**Jensen Huang faces closed-door House questioning today** — Two House committees, Foreign Affairs and the China committee, will interview the Nvidia CEO on Tuesday. They are asking about his relationship with a former Megaspeed executive linked to Chinese intelligence, and whether Nvidia chips got around export controls. The House Intelligence Committee was dropped from the session at the last minute, which Democrats criticised. Huang testifies in public before the Senate Banking Committee on Thursday.
+*Why it matters:* the outcome could tighten US rules on where AI chips can be shipped, and that feeds into how much compute is available and what it costs.
+Source: [CBS News](https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/)
+
+**SpaceX plans 4.3 GW of Bloom fuel cells for a Texas AI data center** — Bloomberg reported on Monday that SpaceX filed for an air-quality permit with Texas regulators. The filing covers about 4.3 gigawatts of Bloom Energy fuel cells to power a data center at Starbase. No binding purchase agreement has been announced. Bloom shares closed up about 18%.
+*Why it matters:* AI labs and their compute suppliers now generate their own power on site because the grid can't connect them fast enough. That makes energy, not only chips, a limit on AI capacity.
+Source: [CNBC](https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html)
