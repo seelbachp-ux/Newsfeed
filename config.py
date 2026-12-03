@@ -54,12 +54,20 @@ VOICE = ""  # e.g. "Samantha" or "Daniel" once you've confirmed it's installed
 # Injected into every beat so Claude knows what "relevant to you" means.
 # Edit this as your focus shifts — it's the single most powerful knob here.
 PROFILE = """
-The reader is an indie developer currently rebuilding a workout-tracking app
-as a native iOS app in SwiftUI (migrating away from a PWA/VPS setup). They
-care about: Swift / SwiftUI, native iOS, AI agents and agent tooling, and
-solo/indie-developer workflows. Use this as light background on the reader's
-tastes — but always follow each section's OWN task for what to include (some
-sections cover unrelated topics like markets).
+The reader is a senior IT and transformation leader in Germany (Head of IT /
+CIO level, retail background) who also builds his own side projects as a hobby
+developer, mostly with Claude Code and AI agents. Current projects:
+- a family journal web app (React + TypeScript PWA, Supabase, Cloudflare R2)
+  that he wants to ship to iOS and Android via Capacitor;
+- a workout-tracking app (PWA on a VPS, possible native SwiftUI rebuild later);
+- small automations on scheduled Claude tasks, such as this digest, personal
+  dashboards and a stock "crash radar" for very large companies.
+At work level he follows enterprise IT: AI adoption in mid-sized companies,
+SAP/ERP modernisation, digital production, IT security and IT operating
+models. Privately he invests (broad index ETFs, AI stocks and IPOs, sharp
+sell-offs in large caps). Use this as light background on the reader's
+interests — but always follow each section's OWN task for what to include
+(some sections cover unrelated topics like markets).
 """
 
 # ── System prompt: the agent's standing instructions ─────────────────────
@@ -105,9 +113,27 @@ BEATS = [
         "prompt": (
             "Search for currently trending GitHub repositories and notable "
             "new open-source projects from the past week that are relevant "
-            "to my coding journey (Swift/SwiftUI, native iOS, AI agent "
-            "tooling, indie-dev workflows). Give me the top 5 with a one-line "
-            "note on why each is worth a look."
+            "to my side projects: Claude Code and AI agent tooling (skills, "
+            "harnesses, MCP), React/TypeScript PWAs, Supabase, Capacitor and "
+            "shipping a web app to iOS/Android, Swift/SwiftUI, and solo-dev "
+            "workflows. Give me the top 5 with a one-line note on why each "
+            "is worth a look."
+        ),
+    },
+    {
+        "key": "cio",
+        "title": "🏢 Enterprise IT & CIO agenda",
+        "prompt": (
+            "Search for the most important enterprise-IT news that a Head of "
+            "IT / CIO at a German mid-sized company (retail, consumer goods, "
+            "manufacturing) should know about: AI adoption in companies "
+            "(agents in business processes, copilots, governance, EU AI Act "
+            "duties), SAP and ERP (S/4HANA migrations, ECC end of "
+            "maintenance, RISE), digital production / Industry 4.0, major "
+            "IT security incidents and NIS2/KRITIS, and notable CIO or IT "
+            "organisation moves in the DACH region. Prefer German and "
+            "European sources where they exist. Write the 'Why it matters' "
+            "line from a CIO's point of view. Give me the top 4–6."
         ),
     },
     {
