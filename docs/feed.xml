@@ -8,6 +8,30 @@
     <itunes:author>AI Digest Agent</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>📈 Reddit ticker radar — 2026-12-10</title>
+      <enclosure url="https://seelbachp-ux.github.io/Newsfeed/episodes/2026-12-10-reddit.mp3" length="1736300" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-reddit.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>🐙 GitHub &amp; open source — 2026-12-10</title>
+      <enclosure url="https://seelbachp-ux.github.io/Newsfeed/episodes/2026-12-10-github.mp3" length="1701164" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-github.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>🏢 Enterprise IT &amp; CIO agenda — 2026-12-10</title>
+      <enclosure url="https://seelbachp-ux.github.io/Newsfeed/episodes/2026-12-10-cio.mp3" length="1771244" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-cio.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>🤖 Latest in AI — 2026-12-10</title>
+      <enclosure url="https://seelbachp-ux.github.io/Newsfeed/episodes/2026-12-10-ai.mp3" length="2237228" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-ai.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
       <title>📈 Reddit ticker radar — 2026-12-09</title>
       <enclosure url="https://seelbachp-ux.github.io/Newsfeed/episodes/2026-12-09-reddit.mp3" length="1628396" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-12-09-reddit.mp3</guid>
