@@ -1,0 +1,19 @@
+**SAP NetWeaver SAML flaw (CVSS 10.0) now actively exploited; CISA adds it to KEV** — CVE-2026-120017 lets an unauthenticated attacker log on as any ABAP user, including DDIC and SAP*, by sending forged, unsigned SAML responses to the ACS endpoint. Onapsis has seen automated attacks with custom tooling since the second week of December. SAP patched the flaw on Nov 10 (Note 3849308), and there is no workaround. CISA listed it as known-exploited on Dec 16 and gave US agencies until Dec 19 to patch.
+*Why it matters:* Any S/4HANA or ECC system with SAML SSO that is still unpatched should be treated as possibly compromised. Patch now, then check logs for SAML POST bursts and privileged logons.
+Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+
+**Redis confirms a CI breach that reached its package-signing key** — Redis confirmed on Dec 16 that an attacker used two engineers' GitHub tokens to push secret-dumping workflows to nine repos. One unprotected build environment exposed the key that signs Redis's Linux packages. Customer backup data from 26 databases was also taken. Redis says no tampered packages have been found, but it is rotating the signing key and has not said whether it was copied.
+*Why it matters:* Pin Redis packages and images to builds released before Dec 14 and check the new key through a separate channel. The bigger lesson is that write access to a repo should never also give access to deployment secrets.
+Source: [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
+
+**Suspected AI agent exploits a NetScaler SDX management flaw days after the PoC** — CVE-2026-141110 (CVSS 9.4) is an authentication bypass in the NetScaler SDX management VM. About 54 hours after a public proof of concept, Defused Cyber recorded what it believes was an AI pentest agent spending six hours on a decoy, doing recon, stealing configs and opening shells. The AI attribution comes from a single source. Patching ADC or Gateway instances does not fix the SVM, which must be upgraded separately.
+*Why it matters:* The gap between a PoC and automated exploitation is now measured in hours. Management interfaces must not be reachable from the internet.
+Source: [CSA CISO Daily Briefing](https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261216/)
+
+**Google opens Gemini Titanium cyber-defence model to vetted partners** — Announced Dec 16. It covers vulnerability discovery, patching, malware analysis and SOC triage (Google reports 85% accuracy on real customer alerts). Access goes through a restricted "Fairwind Beacon" tier for critical-infrastructure operators, governments and security vendors such as CrowdStrike and Palo Alto. It costs $6/$30 per million tokens and is coming to CodeMender.
+*Why it matters:* Your MSSP and security vendors will soon run these models. Ask them how they will use them, and expect a faster flow of vulnerability disclosures in the products you run.
+Source: [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+**Adobe adds an admin-friendly off-switch for generative AI in Photoshop and Lightroom** — From Photoshop 28.1, a preference called "Enable generative AI features" turns off the generative tools while keeping non-generative features like Select Subject. It does not cover third-party plugins. This comes the same day Google conceded an AI-off mode for Search in schools.
+*Why it matters:* Vendors are starting to give customers granular control over AI features. That helps marketing and creative teams with AI-usage policies, brand-safety rules and EU AI Act transparency duties.
+Source: [Adobe blog](https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud)

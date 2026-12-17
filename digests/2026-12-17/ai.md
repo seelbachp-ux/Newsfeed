@@ -1,0 +1,23 @@
+**US states sue OpenAI, Anthropic, Google, Meta and others to halt high-risk frontier models** — A bipartisan group of state attorneys general (Rhode Island, New Mexico, Kentucky and New Hampshire; some outlets add Louisiana) filed a federal suit in Rhode Island on Wednesday (Dec 16). They want a judge to halt the training and release of new high-risk models until independent checks show they are reasonably safe, and they seek an expedited preliminary injunction against the US firms. Defendants also include SpaceX and Chinese labs such as DeepSeek, Alibaba, Moonshot and Z.ai. Anthropic says it already tests for dangerous capabilities and uses outside evaluators. On the same day, former OpenAI and Anthropic researchers alleged that competitive pressure had weakened safety decisions at both labs.
+*Why it matters:* This is the first coordinated state attempt to make independent safety checks a legal precondition for frontier releases. Even a partial injunction would slow US model launches.
+Source: [Axios](https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai)
+
+**Google launches Gemini Titanium, a restricted frontier model for cyber defence** — Announced Dec 16, the model covers vulnerability discovery, exploitation, pentesting, patching, malware reverse engineering and SOC work. Google says its Chrome team used it to find 140 previously unknown bugs, and early testers reported more than 100 zero-days in 48 hours. Access is limited to vetted partners (critical infrastructure operators, allied governments, red teams) through a new "Fairwind Beacon" tier, priced at $6/$30 per million input/output tokens. It is also coming to CodeMender.
+*Why it matters:* Each major lab now has a gated offensive-capable model, so finding vulnerabilities is getting cheaper for defenders and attackers alike.
+Source: [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+**Google pays a record $1bn to settle FTC charges over Gemini and children, and adds an AI-off switch to Search** — The FTC says Google rolled Gemini out to under-13s without parental consent, in breach of COPPA. The $1bn settlement is the largest under COPPA to date. Google is also reversing its November position and will let K-12 schools, and later parents, use Search without AI Overviews, AI Mode or Lens. The order still needs court approval.
+*Why it matters:* It shows "AI can't be switched off" doesn't hold up under regulatory pressure. Expect enterprise and education buyers to demand the same controls.
+Source: [FTC](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law)
+
+**Meta ships Muse Video 2 and Muse Image 2** — Released Dec 16. Muse Video 2 makes clips up to 30 seconds with synced audio, and can extend clips and build multi-scene videos from one prompt. Muse Image 2 improves realism and lets you edit a chosen video keyframe. Both are rolling out across Instagram, WhatsApp, Messenger and Meta's ad tools, and developers get them through the Meta Model API. Output carries an invisible "Content Seal" watermark.
+*Why it matters:* Video with audio built in is becoming a standard feature of social and ad platforms.
+Source: [Meta](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)
+
+**Google releases Gemini Live Duplex 1 for full-duplex voice agents** — The model keeps listening and watching while it talks, so users can interrupt or show something mid-sentence. It is optimised mainly for English. Its sibling, Gemini Live 1, covers 70+ languages and powers Gemini Live on mobile. Both are in AI Studio and the Live API.
+*Why it matters:* Voice agents that can be interrupted naturally take away much of the clunkiness of voice interfaces for apps and customer service.
+Source: [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+
+**Anthropic Economic Index: productivity is up in AI-exposed industries, with no visible job losses yet** — Anthropic's December report finds productivity in the most AI-exposed industries has risen more than 20% since late 2022, against about 3% elsewhere. It finds no clear effect on overall unemployment or pay. The authors say AI explains only part of that gap and flag weaker junior hiring as the risk to watch.
+*Why it matters:* This is early, if partial, evidence of AI productivity gains in the macro data. The junior-hiring signal matters for workforce planning.
+Source: [Anthropic](https://www.anthropic.com/research/economic-index-december-2026-report)
