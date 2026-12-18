@@ -42,7 +42,9 @@ jobs:
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
           # CPU-only torch: the default Linux wheel drags in GBs of CUDA.
-          pip install kokoro soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+          # torch<2.16: 2.16 dropped torch.jit.script, which Kokoro's text
+          # pipeline (curated-transformers) still calls at import.
+          pip install kokoro soundfile "torch<2.16" --extra-index-url https://download.pytorch.org/whl/cpu
 
       - name: Send Telegram, render podcast
         run: python run_cloud.py

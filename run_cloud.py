@@ -12,6 +12,7 @@ today's digest never arrived — so a broken routine can't go silent.
 
 import glob
 import os
+import traceback
 from datetime import date
 
 import config
@@ -35,11 +36,22 @@ def load(day):
     return sections
 
 
+SENT_MARK = ".telegram-sent"   # per-day marker: Telegram already delivered
+
+
 def deliver(day):
     sections = load(day)
-    for s in sections:
-        send_telegram(f"{s['title']}\n\n{s['text']}")
-    print(f"📨 {day}: sent {len(sections)} topic messages to Telegram.")
+    mark = f"digests/{day}/{SENT_MARK}"
+    # A day stays "pending" until its podcast exists. Without this marker a
+    # broken podcast step re-sent the same Telegram messages on every run.
+    if os.path.exists(mark):
+        print(f"📨 {day}: already on Telegram, not sending again.")
+    else:
+        for s in sections:
+            send_telegram(f"{s['title']}\n\n{s['text']}")
+        with open(mark, "w") as f:
+            f.write(date.today().isoformat() + "\n")
+        print(f"📨 {day}: sent {len(sections)} topic messages to Telegram.")
 
     # Podcast only where Kokoro + ffmpeg exist (the workflow sets FEED_BASE_URL).
     if os.environ.get("FEED_BASE_URL"):
@@ -51,8 +63,14 @@ def deliver(day):
 
 def main():
     days = pending()
+    failed = []
     for day in days:
-        deliver(day)
+        # One broken day must not block the Telegram messages of later days.
+        try:
+            deliver(day)
+        except Exception:
+            traceback.print_exc()
+            failed.append(day)
     if days and os.environ.get("FEED_BASE_URL"):
         import build_feed
         build_feed.build()
@@ -64,6 +82,8 @@ def main():
             "https://claude.ai/code/routines"
         )
         raise SystemExit("No digest today.")
+    if failed:
+        raise SystemExit(f"Delivery failed for: {', '.join(failed)}")
 
 
 if __name__ == "__main__":
