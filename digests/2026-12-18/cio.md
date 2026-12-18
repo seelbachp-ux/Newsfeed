@@ -1,0 +1,15 @@
+**US Justice Department confirms a breach in the AI-assisted IIS hacking wave** — The DOJ says attackers got into a legacy emergency-alerting system that was being decommissioned. It has taken the system offline and says there was no significant service disruption. Gambit Security, which found the breach, says phone numbers and text messages were taken. Reuters puts the wider campaign at about 80 US agencies, exploiting the Microsoft IIS flaw disclosed on Dec 9, with AI used to probe weaknesses and pick further targets.
+*Why it matters:* Legacy systems "about to be switched off" are the easy way in. Keep IIS/ASP.NET hosts patched and rebooted, and hunt for webshells, because patching does not remove attackers who are already inside.
+Source: [CNBC](https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html)
+
+**Cyberattack on Orlen disrupts card payments at fuel stations, including about 600 in Germany** — Poland's largest oil group confirmed an attack on Dec 17 and shut down some systems as a precaution, warning of temporary card-payment problems at its stations in Poland, Germany, the Czech Republic and Lithuania. Refineries and energy facilities are running normally, and Poland convened a crisis team. Media speculate about Russian involvement, but nothing has been confirmed.
+*Why it matters:* For a retailer, card payments are the critical system. Check that you can keep selling, offline or through a backup acquirer, when central systems are isolated.
+Source: [Euronews](https://de.euronews.com/2026/12/17/tankstellen-polen-gehackt-cyberangriff-mineralolkonzern-orlen)
+
+**JPMorgan puts more than 25 AI agents behind every wealth advisor** — About 10,900 advisors now use one assistant that routes their work to specialised agents for credit underwriting, portfolio analysis, trust administration and tax strategy. A coordinator picks a frontier or a lighter model for each task, and the agents can suggest actions such as contacting clients after a rate change. Most agents are run by the business departments themselves.
+*Why it matters:* This is the target operating model for agents in business processes: one front end, many agents owned by the departments, and model choice by cost. Governance has to follow the same structure.
+Source: [CNBC](https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html)
+
+**Excel lets users review and undo individual Copilot edits** — A new "Review edits" view summarises every change Copilot made for a request, so users can undo single changes and keep the rest. Show Changes can now filter to Copilot's edits only. It is in the Insider Beta channel and on the web now, with full rollout expected by late January 2027 (admin notice MC1593033).
+*Why it matters:* An audit trail of AI changes to spreadsheets is the kind of human-oversight control finance and controlling teams, and auditors, will ask for. Plan user guidance before rollout.
+Source: [Digital Trends](https://www.digitaltrends.com/computing/excel-now-lets-you-undo-individual-copilot-edits-instead-of-rolling-back-the-whole-batch/)
