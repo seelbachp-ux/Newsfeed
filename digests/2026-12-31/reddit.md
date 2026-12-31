@@ -1,0 +1,16 @@
+**PANW — Palo Alto Networks** — 46 mentions vs 11 (rank 29 → 8). Cybersecurity stocks jumped on Dec 30 after Alphabet's Gemini code theft and an incident at the UK distributor RS Group. At midday Okta was up about 8%, Zscaler 6.2%, CrowdStrike 6% and Palo Alto 4.9%. Palo Alto had already hit a record high the day before, and Reuters later reported that Anthropic had also been targeted. Wells Fargo and Mizuho named their top cybersecurity picks for 2027, and Mizuho warned that the stocks are crowded and expensive. Palo Alto is up about 170% this year. Sentiment: bullish, with talk of a "year of cybersecurity" and some worry about valuations.
+Source: [Yahoo Finance](https://ca.finance.yahoo.com/news/cybersecurity-stocks-surge-ai-driven-165010723.html)
+
+**PLTR — Palantir** — 52 mentions vs 20 (rank 14 → 7). The stock hit a record intraday high of $216.18 on Dec 30 and closed about 2.1% higher at $212.92, while the wider market fell. There was no company news. Posters tie the move to the cybersecurity and AI-software rally and to year-end momentum, with the stock up about 20% for 2026. Sentiment: bullish, with the usual argument about valuation.
+Source: [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64509253/palantir-technologies-stock-hits-new-record-high-on-wednesday)
+
+**TSLA — Tesla** — 30 mentions vs 11 (rank 24 → 11). Tesla published its own collection of analyst forecasts on Dec 29. It shows 481,871 deliveries expected for Q4 and about 1.81 million for 2026, just short of the 2023 record of 1.81 million. Real numbers are due in early January. Threads are arguing about whether Tesla will beat the estimate as it did in Q3, when it came in about 5% above. The stock is down about 14% this year. Sentiment: mixed, with bulls betting on a beat and bears pointing to the falling share price.
+Source: [Drive Tesla Canada](https://driveteslacanada.ca/news/tesla-q4-2026-delivery-consensus/)
+
+**NVDA — NVIDIA** — 171 mentions vs 123 (rank 3 → 2, now the most-discussed single stock). Talk centres on a Reuters report from one unnamed executive that some Nvidia distributors are seeing more cancelled orders. The reasons given are leadership turmoil, US scrutiny of chips diverted to China, and tighter financing. The stock closed at $140.11 on Dec 29 and fell about 2.5% more on Dec 30. It is down about 25% for 2026, while AMD is up about 123%. Sentiment: mostly bearish, with a vocal group calling it the cheapest dip in big tech.
+Source: [24/7 Wall St.](https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/)
+
+**GOOGL / GOOG — Alphabet (cooling off)** — GOOGL 31 mentions vs 69 (rank 4 → 10), GOOG 32 vs 60 (rank 6 → 9). Interest in the Gemini 4 code theft is fading, and discussion has moved on to cybersecurity stocks and the Reuters report that Anthropic was also targeted. Sentiment: neutral to mixed.
+Source: [Reuters via Lufkin Daily News](https://lufkindailynews.com/news_reuters/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/article_23e15f36-34dc-511c-a0d0-a955dde70df6.html)
+
+_Attention radar only — not financial advice. Do your own research._
